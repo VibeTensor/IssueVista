@@ -65,11 +65,12 @@ gh api repos/VibeTensor/IssueVista/milestones --jq '.[] | select(.state=="open")
 - Contingency plans if needed
 
 **Risk Levels by Issue Complexity:**
-| Complexity | Risk Level | Required Action |
-|------------|------------|-----------------|
-| Simple (1-3 SP) | Low | Monitor only |
-| Medium (5 SP) | Medium | Note in research file |
-| Complex (8-13 SP) | High | Document risks before starting |
+
+| Complexity        | Risk Level | Required Action                |
+| ----------------- | ---------- | ------------------------------ |
+| Simple (1-3 SP)   | Low        | Monitor only                   |
+| Medium (5 SP)     | Medium     | Note in research file          |
+| Complex (8-13 SP) | High       | Document risks before starting |
 
 ### Step 0D: Update Project Board Status
 

@@ -94,15 +94,16 @@ npm run format
 ## Prettier Configuration
 
 Matches `.editorconfig`:
-| Setting | Value |
-|---------|-------|
-| tabWidth | 2 |
-| useTabs | false |
-| semi | true |
-| singleQuote | true |
-| trailingComma | none |
-| printWidth | 100 |
-| endOfLine | lf |
+
+| Setting       | Value |
+| ------------- | ----- |
+| tabWidth      | 2     |
+| useTabs       | false |
+| semi          | true  |
+| singleQuote   | true  |
+| trailingComma | none  |
+| printWidth    | 100   |
+| endOfLine     | lf    |
 
 ## Git Conventions
 
