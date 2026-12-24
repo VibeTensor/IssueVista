@@ -144,10 +144,11 @@ For each committed story:
 **Sprint Goal:** [Goal statement]
 
 **Committed Stories:**
-| # | Title | Points | Assignee | Priority |
-|---|-------|--------|----------|----------|
-| 1 | Story 1 | X | @user | P1 |
-| 2 | Story 2 | X | @user | P1 |
+
+| #   | Title   | Points | Assignee | Priority |
+| --- | ------- | ------ | -------- | -------- |
+| 1   | Story 1 | X      | @user    | P1       |
+| 2   | Story 2 | X      | @user    | P1       |
 
 **Total Committed:** X story points
 **Team Capacity:** Y story points

@@ -5,22 +5,24 @@
 ### Risk Assessment Framework
 
 **Probability Scale:**
-| Level | Description | Percentage |
-|-------|-------------|------------|
-| 1 - Very Low | Unlikely to occur | <10% |
-| 2 - Low | Could occur | 10-30% |
-| 3 - Medium | Likely to occur | 30-60% |
-| 4 - High | Very likely | 60-90% |
-| 5 - Very High | Almost certain | >90% |
+
+| Level         | Description       | Percentage |
+| ------------- | ----------------- | ---------- |
+| 1 - Very Low  | Unlikely to occur | <10%       |
+| 2 - Low       | Could occur       | 10-30%     |
+| 3 - Medium    | Likely to occur   | 30-60%     |
+| 4 - High      | Very likely       | 60-90%     |
+| 5 - Very High | Almost certain    | >90%       |
 
 **Impact Scale:**
-| Level | Description | Effect |
-|-------|-------------|--------|
-| 1 - Minimal | Negligible impact | <1 day delay |
-| 2 - Minor | Small impact | 1-3 days delay |
-| 3 - Moderate | Noticeable impact | 1-2 weeks delay |
-| 4 - Major | Significant impact | 2-4 weeks delay |
-| 5 - Severe | Critical impact | >1 month delay |
+
+| Level        | Description        | Effect          |
+| ------------ | ------------------ | --------------- |
+| 1 - Minimal  | Negligible impact  | <1 day delay    |
+| 2 - Minor    | Small impact       | 1-3 days delay  |
+| 3 - Moderate | Noticeable impact  | 1-2 weeks delay |
+| 4 - Major    | Significant impact | 2-4 weeks delay |
+| 5 - Severe   | Critical impact    | >1 month delay  |
 
 **Risk Score:** Probability x Impact (1-25)
 
@@ -294,9 +296,10 @@ When planning complex stories (5+ SP), document risk exposure:
 **Story Points:** X
 
 **Risk Assessment:**
-| Risk ID | Exposure | Mitigation Applied |
-|---------|----------|-------------------|
-| RISK-00X | High/Med/Low | [Strategy] |
+
+| Risk ID  | Exposure     | Mitigation Applied |
+| -------- | ------------ | ------------------ |
+| RISK-00X | High/Med/Low | [Strategy]         |
 
 **Acceptance Criteria Risk Impact:**
 
