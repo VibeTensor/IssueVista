@@ -80,9 +80,9 @@ export const siteConfig = {
       { name: 'Twitter', url: 'https://twitter.com/vibetensor', icon: 'twitter' }
     ],
     links: [
-      { text: 'Features', url: '#features' },
-      { text: 'Use Cases', url: '#use-cases' },
-      { text: 'Community', url: '#community' },
+      { text: 'Features', url: '/#features' },
+      { text: 'Use Cases', url: '/#use-cases' },
+      { text: 'Community', url: '/#community' },
       { text: 'GitHub', url: 'https://github.com/VibeTensor/IssueVista' }
     ],
     bottomText: 'Built by VibeTensor Private Limited',

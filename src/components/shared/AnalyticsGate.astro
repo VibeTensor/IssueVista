@@ -1,0 +1,21 @@
+---
+// Runs before Cloudflare Web Analytics, which the vibetensor.com zone adds to every page. Setting
+// __cfBeacon makes that script exit, for visitors who opted out on /privacy and for Global Privacy
+// Control or Do Not Track.
+---
+
+<script is:inline>
+  (function () {
+    let off = null;
+    const browser = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
+    try {
+      off = localStorage.getItem('analytics-opt-out');
+    } catch (e) {
+      // Storage is blocked: only the browser signals count.
+    }
+    if (browser || off === '1') {
+      window.__analyticsOff = browser ? 'browser' : 'choice';
+      window.__cfBeacon = { load: 'single' };
+    }
+  })();
+</script>

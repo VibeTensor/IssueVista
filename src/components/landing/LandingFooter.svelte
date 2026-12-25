@@ -90,6 +90,10 @@
       <p class="footer-copy">{siteConfig.footer.bottomText}</p>
     </div>
 
+    <p class="footer-privacy">
+      This site uses analytics to improve it. <a href="/privacy">Privacy policy</a>.
+    </p>
+
     <BorderText text={siteConfig.footer.brandText} class="footer-brand-text" />
   </div>
 </footer>
@@ -184,6 +188,17 @@
   .footer-copy {
     font-size: 0.875rem;
     color: var(--theme-text-muted);
+  }
+
+  .footer-privacy {
+    font-size: 0.75rem;
+    color: var(--theme-text-muted);
+  }
+
+  .footer-privacy a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
 
   :global(.footer-brand-text) {
