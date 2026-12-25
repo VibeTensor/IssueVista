@@ -67,6 +67,8 @@ export default tseslint.config(
       // Layout.astro files have is:inline scripts that ESLint can't parse
       'src/layouts/Layout.astro',
       'src/layouts/LandingLayout.astro',
+      'src/components/shared/AnalyticsGate.astro',
+      'src/pages/privacy.astro',
       // Magic UI template source (not part of project build)
       'magicuidesign-devtool-template/'
     ]

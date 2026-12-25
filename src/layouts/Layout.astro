@@ -1,4 +1,5 @@
 ---
+import AnalyticsGate from '../components/shared/AnalyticsGate.astro';
 import {
   Footer,
   Header,
@@ -27,6 +28,7 @@ const ogImage = `${siteUrl}/og-image.png`;
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <AnalyticsGate />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="generator" content={Astro.generator} />
 
@@ -2493,10 +2495,5 @@ const ogImage = `${siteUrl}/og-image.png`;
     <ScrollToTop client:idle />
     <ThemeSelector client:idle />
     <Footer client:visible />
-    <script
-      is:inline
-      defer
-      src="https://static.cloudflareinsights.com/beacon.min.js"
-      data-cf-beacon='{"token": "ISSUEVISTA_CF_ANALYTICS_TOKEN"}'></script>
   </body>
 </html>
