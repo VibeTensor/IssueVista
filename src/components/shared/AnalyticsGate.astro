@@ -2,9 +2,10 @@
 // Runs before Cloudflare Web Analytics, which the vibetensor.com zone adds to every page. Setting
 // __cfBeacon makes that script exit, for visitors who opted out on /privacy and for Global Privacy
 // Control or Do Not Track.
+// data-cfasync keeps Cloudflare Rocket Loader from delaying it.
 ---
 
-<script is:inline>
+<script is:inline data-cfasync="false">
   (function () {
     let off = null;
     const browser = navigator.globalPrivacyControl === true || navigator.doNotTrack === '1';
