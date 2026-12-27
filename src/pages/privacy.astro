@@ -1,0 +1,117 @@
+---
+import LandingLayout from '../layouts/LandingLayout.astro';
+import LandingFooter from '../components/landing/LandingFooter.svelte';
+---
+
+<LandingLayout
+  title="Privacy - IssueVista"
+  description="What IssueVista measures, what it keeps in your browser, and how to turn analytics off."
+>
+  <main class="privacy">
+    <p><a href="/">IssueVista</a></p>
+    <h1>Privacy</h1>
+    <p>IssueVista is run by VibeTensor Private Limited. Updated 25 December 2026.</p>
+
+    <h2 id="analytics">Analytics</h2>
+    <p>
+      We measure how this site is used so we can improve it, on every visit, with
+      <strong>Cloudflare Web Analytics</strong> (Cloudflare, Inc.). It records the page address, referring
+      site, browser and device type, country, and loading speed. It sets no cookies. The data is processed
+      at the Cloudflare data centre near you, and reports go back six months.
+    </p>
+    <p>
+      To opt out, use this switch. Analytics is also off if your browser sends a Global Privacy
+      Control or Do Not Track signal.
+    </p>
+    <label class="switch">
+      <input
+        type="checkbox"
+        role="switch"
+        id="analytics-switch"
+        checked
+        aria-describedby="analytics-note"
+      />
+      Allow analytics in this browser
+    </label>
+    <p id="analytics-note">
+      Untick to stop all analytics here. We remember your choice in this browser.
+    </p>
+
+    <h2>Your browser</h2>
+    <p>
+      Your theme, bookmarks, recent searches and, if you add one, your GitHub token are kept in your
+      browser's local storage. Clear site data to remove them.
+    </p>
+
+    <h2>Contact</h2>
+    <p>Write to <a href="mailto:info@vibetensor.com">info@vibetensor.com</a>.</p>
+  </main>
+  <LandingFooter client:visible />
+</LandingLayout>
+
+<script is:inline>
+  (function () {
+    const box = document.getElementById('analytics-switch');
+    box.checked = !window.__analyticsOff;
+    if (window.__analyticsOff === 'browser') {
+      box.disabled = true;
+      document.getElementById('analytics-note').textContent =
+        'Off, because your browser sends a Global Privacy Control or Do Not Track signal.';
+    }
+    box.addEventListener('change', function () {
+      // Cloudflare's script reports once more as the page unloads; drop that report too.
+      if (!box.checked) navigator.sendBeacon = () => true;
+      localStorage.setItem('analytics-opt-out', box.checked ? '0' : '1');
+      location.reload();
+    });
+  })();
+</script>
+
+<style>
+  .privacy {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2.5rem 1rem;
+    line-height: 1.6;
+    color: var(--theme-text-primary);
+  }
+
+  .privacy h1 {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+
+  .privacy h2 {
+    margin-top: 2rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+  }
+
+  .privacy p {
+    margin-top: 0.75rem;
+  }
+
+  .privacy a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .switch {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 1rem;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--theme-border);
+    border-radius: 0.5rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .switch input {
+    width: 1.25rem;
+    height: 1.25rem;
+    accent-color: var(--theme-accent);
+  }
+</style>

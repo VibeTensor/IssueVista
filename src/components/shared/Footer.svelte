@@ -145,6 +145,10 @@
       </nav>
       <p class="footer-copy">Built by VibeTensor Private Limited</p>
     </div>
+
+    <p class="footer-privacy">
+      This site uses analytics to improve it. <a href="/privacy">Privacy policy</a>.
+    </p>
   </div>
 </footer>
 
@@ -280,6 +284,17 @@
   .footer-copy {
     font-size: 0.625rem;
     color: var(--theme-text-muted);
+  }
+
+  .footer-privacy {
+    font-size: 0.6875rem;
+    color: var(--theme-text-muted);
+  }
+
+  .footer-privacy a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
 
   /* Mobile */
