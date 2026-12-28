@@ -70,8 +70,8 @@ export const siteConfig = {
     }
   ],
   stats: [
-    { value: '500+', label: 'Repos Searched' },
-    { value: '10K+', label: 'Issues Discovered' },
+    { value: 'Any', label: 'Public repo' },
+    { value: 'No', label: 'Signup needed' },
     { value: '100%', label: 'Open Source' }
   ],
   footer: {

@@ -235,7 +235,7 @@ npx vitest run -t "should have pulse animation class"
 
 **Total E2E Tests: 24**
 
-**Grand Total: 52 tests**
+**Grand Total: 520+ unit tests**
 
 ---
 
